@@ -1,0 +1,984 @@
+2025-10-28T08:15:08.793Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build - ${BUILD_NUMBER}","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T08:15:08.832Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [128cf6d4-c698-432c-9f39-e9d8992c51db]  Starting testhub from 15730:0
+2025-10-28T08:15:08.833Z CLI info  [manishasardar_HBC0EW]   [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T08:15:11.590Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [128cf6d4-c698-432c-9f39-e9d8992c51db]  startBuild: response=5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5
+2025-10-28T08:15:11.593Z CLI info  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T08:15:13.125Z CLI info  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T08:15:14.336Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  stopBuild: 5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5 request={"finished_at":"2025-10-28T08:15:11.614Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T08:15:14.337Z CLI info  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T08:15:14.339Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  Visit https://automation.browserstack.com/builds/5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5 to view build report, insights, and many more debugging information all at one place!
+2025-10-28T08:16:29.351Z CLI error [core:http]  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  Failed queued request: POST sdk/v1/event connect ETIMEDOUT 104.19.162.75:443
+2025-10-28T08:16:29.354Z CLI info  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T08:16:29.667Z CLI info  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T08:16:31.251Z CLI info [main]  [manishasardar_HBC0EW]  [5zajrwqgyinoxfqikx9lfcv8y7wasmtjc2lsmcz5]  [128cf6d4-c698-432c-9f39-e9d8992c51db]  Received graceful signal termination, performing cleanup
+2025-10-28T14:27:36.123Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build - ${BUILD_NUMBER}","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T14:27:36.196Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [ca490ef1-7c63-443c-9289-9523b949da8f]  Starting testhub from 47820:0
+2025-10-28T14:27:36.196Z CLI info  [manishasardar_HBC0EW]   [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T14:27:36.858Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [ca490ef1-7c63-443c-9289-9523b949da8f]  startBuild: response=8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk
+2025-10-28T14:27:36.861Z CLI info  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:27:38.354Z CLI info  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T14:27:39.726Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  stopBuild: 8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk request={"finished_at":"2025-10-28T14:27:36.883Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T14:27:39.728Z CLI info  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:27:39.729Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  Visit https://automation.browserstack.com/builds/8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk to view build report, insights, and many more debugging information all at one place!
+2025-10-28T14:27:41.103Z CLI info  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T14:27:41.637Z CLI info  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T14:27:45.151Z CLI info [main]  [manishasardar_HBC0EW]  [8gthu97816xlymo60fu8yhvvawbvxbksdi472wbk]  [ca490ef1-7c63-443c-9289-9523b949da8f]  Received graceful signal termination, performing cleanup
+2025-10-28T14:41:51.098Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build - ${BUILD_NUMBER}","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T14:41:51.150Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [b2533339-3632-4dc9-ba92-7e50779fbe15]  Starting testhub from 48667:0
+2025-10-28T14:41:51.150Z CLI info  [manishasardar_HBC0EW]   [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T14:41:52.102Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [b2533339-3632-4dc9-ba92-7e50779fbe15]  startBuild: response=npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc
+2025-10-28T14:41:52.105Z CLI info  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:41:54.030Z CLI info  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T14:41:54.801Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  stopBuild: npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc request={"finished_at":"2025-10-28T14:41:52.127Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T14:41:54.802Z CLI info  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:41:54.803Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  Visit https://automation.browserstack.com/builds/npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc to view build report, insights, and many more debugging information all at one place!
+2025-10-28T14:43:09.815Z CLI error [core:http]  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  Failed queued request: POST sdk/v1/event connect ETIMEDOUT 104.19.162.75:443
+2025-10-28T14:43:09.818Z CLI info  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T14:43:11.020Z CLI info  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T14:43:14.755Z CLI info [main]  [manishasardar_HBC0EW]  [npfk6ozlmmaa6imamzmhfmia9iewufpct4kptqnc]  [b2533339-3632-4dc9-ba92-7e50779fbe15]  Received graceful signal termination, performing cleanup
+2025-10-28T14:47:17.746Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build - ${BUILD_NUMBER}","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T14:47:17.797Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  Starting testhub from 51185:0
+2025-10-28T14:47:17.797Z CLI info  [manishasardar_HBC0EW]   [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T14:48:33.268Z CLI error [core:http]  [manishasardar_HBC0EW]   [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  Failed queued request: POST api/v1/build/start connect ETIMEDOUT 104.19.163.75:443
+2025-10-28T14:48:33.272Z CLI info  [manishasardar_HBC0EW]   [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T14:48:36.847Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  startBuild: response=clro3zfc7fbvg2yp2fcy8nsnrhrl2aoqmilv62ij
+2025-10-28T14:48:36.849Z CLI info  [manishasardar_HBC0EW]  [clro3zfc7fbvg2yp2fcy8nsnrhrl2aoqmilv62ij]  [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:48:36.871Z CLI info [main]  [manishasardar_HBC0EW]  [clro3zfc7fbvg2yp2fcy8nsnrhrl2aoqmilv62ij]  [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  Received graceful signal termination, performing cleanup
+2025-10-28T14:48:38.733Z CLI info  [manishasardar_HBC0EW]  [clro3zfc7fbvg2yp2fcy8nsnrhrl2aoqmilv62ij]  [98bc3d34-dee5-481d-8695-07cb2df6c3cf]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T14:57:46.448Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build ","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T14:57:46.525Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [56ee9daa-0d66-4505-a133-9a2f58590b85]  Starting testhub from 52593:0
+2025-10-28T14:57:46.525Z CLI info  [manishasardar_HBC0EW]   [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T14:57:49.959Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [56ee9daa-0d66-4505-a133-9a2f58590b85]  startBuild: response=tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9
+2025-10-28T14:57:49.961Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:57:51.676Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-28T14:57:55.215Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-28T14:57:56.334Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-28T14:57:56.360Z CLI info [sdk:service]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Driver initialized as primary driver: platformIndex=0
+2025-10-28T14:57:58.347Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-28T14:58:03.006Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+    integrations: { browserstack: [Object] }
+  }
+} to 52593:0
+2025-10-28T14:58:03.008Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.in/ap/signin');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-28T14:58:02.994Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52593:0
+2025-10-28T14:58:03.968Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-28T14:58:02.994Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 52593:0
+2025-10-28T14:58:03.969Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T14:58:09.619Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"8.47.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"ce75ad1f-215d-4bab-a478-6fe6061943c8","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Amazon Login Page - should navigate to Amazon login page","test_name":"should navigate to Amazon login page","test_code":"async () => {\n    await browser.url('https://www.amazon.in/ap/signin');\n    const signInHeader = await $('h1.a-spacing-small');\n    await expect(signInHeader).toBeDisplayed();\n  }","test_file_path":"Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js","test_location":"tests/amazonLogin.test.js","test_scope":"Amazon Login Page - should navigate to Amazon login page","test_scopes":["Amazon Login Page"],"test_started_at":"2025-10-28T14:58:02.994Z","automate_session_name":"Amazon Login Page - should navigate to Amazon login page","test_failure":[{"backtrace":["Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","Error: Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"\n    at Context.<anonymous> (/Users/manishasardar/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js:5:32)"]}],"test_failure_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","test_failure_type":"UnhandledError","test_ended_at":"2025-10-28T14:58:09.613Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \u001b[32m\"displayed\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mnot \u001b[27mdisplayed\"\u001b[39m","test_deferred":true,"logs":[]}
+2025-10-28T14:58:09.621Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.in/ap/signin');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'failed',
+    duration_in_ms: 6619,
+    started_at: '2025-10-28T14:58:02.994Z',
+    finished_at: '2025-10-28T14:58:09.613Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+      '\n' +
+      'Expected: "displayed"\n' +
+      'Received: "not displayed"',
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52593:0
+2025-10-28T14:58:09.973Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'ce75ad1f-215d-4bab-a478-6fe6061943c8',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'failed',
+      duration_in_ms: 6619,
+      started_at: '2025-10-28T14:58:02.994Z',
+      finished_at: '2025-10-28T14:58:09.613Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+        '\n' +
+        'Expected: "displayed"\n' +
+        'Received: "not displayed"',
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 52593:0
+2025-10-28T14:58:09.974Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T14:58:15.151Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T14:58:17.307Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  stopBuild: tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9 request={"finished_at":"2025-10-28T14:58:15.150Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T14:58:17.309Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T14:58:17.312Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Visit https://automation.browserstack.com/builds/tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9 to view build report, insights, and many more debugging information all at one place!
+2025-10-28T14:58:19.375Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T14:58:22.876Z CLI info  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T14:58:25.449Z CLI info [main]  [manishasardar_HBC0EW]  [tdnbxcw3f7pjdd3klfbymgarnuyywo8fyr5apxz9]  [56ee9daa-0d66-4505-a133-9a2f58590b85]  Received graceful signal termination, performing cleanup
+2025-10-28T15:01:11.695Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build ","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T15:01:11.746Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Starting testhub from 52895:0
+2025-10-28T15:01:11.746Z CLI info  [manishasardar_HBC0EW]   [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T15:01:13.123Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  startBuild: response=x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy
+2025-10-28T15:01:13.124Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:01:14.166Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-28T15:01:15.069Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-28T15:01:15.497Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-28T15:01:15.520Z CLI info [sdk:service]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Driver initialized as primary driver: platformIndex=0
+2025-10-28T15:01:18.536Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-28T15:01:21.657Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+    integrations: { browserstack: [Object] }
+  }
+} to 52895:0
+2025-10-28T15:01:21.659Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.in/ap/signin');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-28T15:01:21.647Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52895:0
+2025-10-28T15:01:23.131Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-28T15:01:21.647Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 52895:0
+2025-10-28T15:01:23.133Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:01:29.214Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"8.47.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"e0af928d-94a8-4fde-9689-f643b9ca561f","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Amazon Login Page - should navigate to Amazon login page","test_name":"should navigate to Amazon login page","test_code":"async () => {\n    await browser.url('https://www.amazon.in/ap/signin');\n    const signInHeader = await $('h1.a-spacing-small');\n    await expect(signInHeader).toBeDisplayed();\n  }","test_file_path":"Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js","test_location":"tests/amazonLogin.test.js","test_scope":"Amazon Login Page - should navigate to Amazon login page","test_scopes":["Amazon Login Page"],"test_started_at":"2025-10-28T15:01:21.647Z","automate_session_name":"Amazon Login Page - should navigate to Amazon login page","test_failure":[{"backtrace":["Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","Error: Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"\n    at Context.<anonymous> (/Users/manishasardar/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js:5:32)"]}],"test_failure_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","test_failure_type":"UnhandledError","test_ended_at":"2025-10-28T15:01:29.208Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \u001b[32m\"displayed\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mnot \u001b[27mdisplayed\"\u001b[39m","test_deferred":true,"logs":[]}
+2025-10-28T15:01:29.215Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.in/ap/signin');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'failed',
+    duration_in_ms: 7561,
+    started_at: '2025-10-28T15:01:21.647Z',
+    finished_at: '2025-10-28T15:01:29.208Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+      '\n' +
+      'Expected: "displayed"\n' +
+      'Received: "not displayed"',
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52895:0
+2025-10-28T15:01:31.134Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'e0af928d-94a8-4fde-9689-f643b9ca561f',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'failed',
+      duration_in_ms: 7561,
+      started_at: '2025-10-28T15:01:21.647Z',
+      finished_at: '2025-10-28T15:01:29.208Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+        '\n' +
+        'Expected: "displayed"\n' +
+        'Received: "not displayed"',
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 52895:0
+2025-10-28T15:01:31.136Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:01:33.853Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T15:01:36.051Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  stopBuild: x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy request={"finished_at":"2025-10-28T15:01:33.853Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T15:01:36.053Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:01:36.055Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Visit https://automation.browserstack.com/builds/x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy to view build report, insights, and many more debugging information all at one place!
+2025-10-28T15:02:51.067Z CLI error [core:http]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Failed queued request: POST sdk/v1/event connect ETIMEDOUT 104.19.163.75:443
+2025-10-28T15:02:51.068Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T15:02:51.994Z CLI info  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T15:03:00.028Z CLI info [main]  [manishasardar_HBC0EW]  [x30wbeflredfindnplw0grwvw4rz2frhnrmmizvy]  [f1b2cd73-cf74-4dd7-90f4-ba56b1b6240a]  Received graceful signal termination, performing cleanup
+2025-10-28T15:14:52.427Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build ","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T15:14:52.479Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [4a619b3c-7332-44f8-8bf8-394924637b01]  Starting testhub from 55903:0
+2025-10-28T15:14:52.480Z CLI info  [manishasardar_HBC0EW]   [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T15:14:55.036Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [4a619b3c-7332-44f8-8bf8-394924637b01]  startBuild: response=guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze
+2025-10-28T15:14:55.038Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:14:56.430Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-28T15:14:57.241Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-28T15:14:57.483Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-28T15:14:57.510Z CLI info [sdk:service]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Driver initialized as primary driver: platformIndex=0
+2025-10-28T15:15:01.776Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-28T15:15:06.226Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+    integrations: { browserstack: [Object] }
+  }
+} to 55903:0
+2025-10-28T15:15:06.228Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-28T15:15:06.215Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 55903:0
+2025-10-28T15:15:07.044Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-28T15:15:06.215Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 55903:0
+2025-10-28T15:15:07.045Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:15:20.332Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"8.47.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"b2703977-f412-49da-8ef0-b3d4ce63cad2","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Amazon Login Page - should navigate to Amazon login page","test_name":"should navigate to Amazon login page","test_code":"async () => {\n    await browser.url('https://www.amazon.com/');\n    const signInHeader = await $('h1.a-spacing-small');\n    await expect(signInHeader).toBeDisplayed();\n  }","test_file_path":"Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js","test_location":"tests/amazonLogin.test.js","test_scope":"Amazon Login Page - should navigate to Amazon login page","test_scopes":["Amazon Login Page"],"test_started_at":"2025-10-28T15:15:06.215Z","automate_session_name":"Amazon Login Page - should navigate to Amazon login page","test_failure":[{"backtrace":["Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","Error: Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"\n    at Context.<anonymous> (/Users/manishasardar/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js:5:32)"]}],"test_failure_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \"displayed\"\nReceived: \"not displayed\"","test_failure_type":"UnhandledError","test_ended_at":"2025-10-28T15:15:20.323Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Expect $(`h1.a-spacing-small`) to be displayed\n\nExpected: \u001b[32m\"displayed\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mnot \u001b[27mdisplayed\"\u001b[39m","test_deferred":true,"logs":[]}
+2025-10-28T15:15:20.334Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "    const signInHeader = await $('h1.a-spacing-small');\n" +
+        '    await expect(signInHeader).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'failed',
+    duration_in_ms: 14108,
+    started_at: '2025-10-28T15:15:06.215Z',
+    finished_at: '2025-10-28T15:15:20.323Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+      '\n' +
+      'Expected: "displayed"\n' +
+      'Received: "not displayed"',
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 55903:0
+2025-10-28T15:15:21.053Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'b2703977-f412-49da-8ef0-b3d4ce63cad2',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'failed',
+      duration_in_ms: 14108,
+      started_at: '2025-10-28T15:15:06.215Z',
+      finished_at: '2025-10-28T15:15:20.323Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: 'Expect $(`h1.a-spacing-small`) to be displayed\n' +
+        '\n' +
+        'Expected: "displayed"\n' +
+        'Received: "not displayed"',
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 55903:0
+2025-10-28T15:15:21.054Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:15:27.002Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T15:15:29.137Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  stopBuild: guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze request={"finished_at":"2025-10-28T15:15:27.001Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T15:15:29.138Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:15:29.139Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Visit https://automation.browserstack.com/builds/guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze to view build report, insights, and many more debugging information all at one place!
+2025-10-28T15:15:32.164Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T15:15:34.063Z CLI info  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T15:15:42.331Z CLI info [main]  [manishasardar_HBC0EW]  [guvu9whh5cor4ktgcplbx3rqvvhi92mepxtf2aze]  [4a619b3c-7332-44f8-8bf8-394924637b01]  Received graceful signal termination, performing cleanup
+2025-10-28T15:19:00.846Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build ","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T15:19:00.893Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Starting testhub from 56321:0
+2025-10-28T15:19:00.893Z CLI info  [manishasardar_HBC0EW]   [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T15:19:03.566Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [32894525-2960-4dd1-90a9-8ad45f81ae4f]  startBuild: response=7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs
+2025-10-28T15:19:03.568Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:19:04.288Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-28T15:19:10.698Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-28T15:19:10.797Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-28T15:19:10.823Z CLI info [sdk:service]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Driver initialized as primary driver: platformIndex=0
+2025-10-28T15:19:13.551Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-28T15:19:19.987Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+    integrations: { browserstack: [Object] }
+  }
+} to 56321:0
+2025-10-28T15:19:19.989Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "     await $('#nav-link-accountList').click();\n" +
+        "    const loginHeading = await $('h1.a-spacing-small');\n" +
+        "     await expect(loginHeading).toHaveTextContaining('Sign in');\n" +
+        '\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-28T15:19:19.977Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 56321:0
+2025-10-28T15:19:21.577Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-28T15:19:19.977Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 56321:0
+2025-10-28T15:19:21.577Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:19:26.788Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"8.47.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"be4e862a-4a79-4147-b110-0263f2314e12","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Amazon Login Page - should navigate to Amazon login page","test_name":"should navigate to Amazon login page","test_code":"async () => {\n    await browser.url('https://www.amazon.com/');\n     await $('#nav-link-accountList').click();\n    const loginHeading = await $('h1.a-spacing-small');\n     await expect(loginHeading).toHaveTextContaining('Sign in');\n\n  }","test_file_path":"Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js","test_location":"tests/amazonLogin.test.js","test_scope":"Amazon Login Page - should navigate to Amazon login page","test_scopes":["Amazon Login Page"],"test_started_at":"2025-10-28T15:19:19.977Z","automate_session_name":"Amazon Login Page - should navigate to Amazon login page","test_failure":[{"backtrace":["Can't call click on element with selector \"#nav-link-accountList\" because element wasn't found","Error: Can't call click on element with selector \"#nav-link-accountList\" because element wasn't found\n    at async Context.<anonymous> (/Users/manishasardar/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js:4:6)"]}],"test_failure_reason":"Can't call click on element with selector \"#nav-link-accountList\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2025-10-28T15:19:26.778Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call click on element with selector \"#nav-link-accountList\" because element wasn't found","test_deferred":true,"logs":[]}
+2025-10-28T15:19:26.790Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "     await $('#nav-link-accountList').click();\n" +
+        "    const loginHeading = await $('h1.a-spacing-small');\n" +
+        "     await expect(loginHeading).toHaveTextContaining('Sign in');\n" +
+        '\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'failed',
+    duration_in_ms: 6801,
+    started_at: '2025-10-28T15:19:19.977Z',
+    finished_at: '2025-10-28T15:19:26.778Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call click on element with selector "#nav-link-accountList" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 56321:0
+2025-10-28T15:19:27.582Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'be4e862a-4a79-4147-b110-0263f2314e12',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'failed',
+      duration_in_ms: 6801,
+      started_at: '2025-10-28T15:19:19.977Z',
+      finished_at: '2025-10-28T15:19:26.778Z',
+      failure: [Array],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call click on element with selector "#nav-link-accountList" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 56321:0
+2025-10-28T15:19:27.583Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:19:34.277Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T15:19:37.018Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  stopBuild: 7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs request={"finished_at":"2025-10-28T15:19:34.277Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T15:19:37.019Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:19:37.020Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Visit https://automation.browserstack.com/builds/7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs to view build report, insights, and many more debugging information all at one place!
+2025-10-28T15:19:39.288Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T15:19:41.255Z CLI info  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T15:19:44.830Z CLI info [main]  [manishasardar_HBC0EW]  [7crzvhjujrmb13vrqhsjelmszd9bvn4lkerafgxs]  [32894525-2960-4dd1-90a9-8ad45f81ae4f]  Received graceful signal termination, performing cleanup
+2025-10-28T15:20:15.511Z CLI info     Config : {"userName":"manishasardar_HBC0EW","accessKey":"yJ2iAmvXYSHurcFJqp4L","platforms":[{"browserName":"chrome","os":"Windows","osVersion":"11","projectName":"Jenkins BrowserStack Amazon Test","buildName":"Build ","sessionName":"Amazon Login Navigation","wdioService":"8.47.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2025-10-28T15:20:15.559Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Starting testhub from 56469:0
+2025-10-28T15:20:15.559Z CLI info  [manishasardar_HBC0EW]   [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2025-10-28T15:20:19.351Z CLI info [testhub:module]  [manishasardar_HBC0EW]   [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  startBuild: response=0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn
+2025-10-28T15:20:19.354Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:20:20.899Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2025-10-28T15:20:22.119Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2025-10-28T15:20:22.468Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2025-10-28T15:20:22.495Z CLI info [sdk:service]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Driver initialized as primary driver: platformIndex=0
+2025-10-28T15:20:23.396Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2025-10-28T15:20:31.486Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+    integrations: { browserstack: [Object] }
+  }
+} to 56469:0
+2025-10-28T15:20:31.487Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "     //await $('#nav-link-accountList').click();\n" +
+        "    //const loginHeading = await $('h1.a-spacing-small');\n" +
+        "    // await expect(loginHeading).toHaveTextContaining('Sign in');\n" +
+        '\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2025-10-28T15:20:31.473Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 56469:0
+2025-10-28T15:20:33.363Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+      integrations: [Object]
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2025-10-28T15:20:31.473Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 56469:0
+2025-10-28T15:20:33.365Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:20:36.092Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"8.47.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"dc48f4e5-d0fa-441a-8536-f17896694443","test_result":"passed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Amazon Login Page - should navigate to Amazon login page","test_name":"should navigate to Amazon login page","test_code":"async () => {\n    await browser.url('https://www.amazon.com/');\n     //await $('#nav-link-accountList').click();\n    //const loginHeading = await $('h1.a-spacing-small');\n    // await expect(loginHeading).toHaveTextContaining('Sign in');\n\n  }","test_file_path":"Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js","test_location":"tests/amazonLogin.test.js","test_scope":"Amazon Login Page - should navigate to Amazon login page","test_scopes":["Amazon Login Page"],"test_started_at":"2025-10-28T15:20:31.473Z","automate_session_name":"Amazon Login Page - should navigate to Amazon login page","test_failure":null,"test_failure_reason":null,"test_failure_type":null,"test_ended_at":"2025-10-28T15:20:36.087Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"passed","test_deferred":true,"logs":[]}
+2025-10-28T15:20:36.094Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+    name: 'should navigate to Amazon login page',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        "    await browser.url('https://www.amazon.com/');\n" +
+        "     //await $('#nav-link-accountList').click();\n" +
+        "    //const loginHeading = await $('h1.a-spacing-small');\n" +
+        "    // await expect(loginHeading).toHaveTextContaining('Sign in');\n" +
+        '\n' +
+        '  }'
+    },
+    identifier: 'should navigate to Amazon login page',
+    scope: 'Amazon Login Page - should navigate to Amazon login page',
+    scopes: [ 'Amazon Login Page' ],
+    file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+    result: 'passed',
+    duration_in_ms: 4614,
+    started_at: '2025-10-28T15:20:31.473Z',
+    finished_at: '2025-10-28T15:20:36.087Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 56469:0
+2025-10-28T15:20:37.364Z CLI info [testhub:request-queue-handler]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'dc48f4e5-d0fa-441a-8536-f17896694443',
+      name: 'should navigate to Amazon login page',
+      body: [Object],
+      identifier: 'should navigate to Amazon login page',
+      scope: 'Amazon Login Page - should navigate to Amazon login page',
+      scopes: [Array],
+      file_name: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      vc_filepath: 'Downloads/jenkins-browserstack-amazon/Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      location: 'Downloads/jenkins-browserstack-amazon/tests/amazonLogin.test.js',
+      result: 'passed',
+      duration_in_ms: 4614,
+      started_at: '2025-10-28T15:20:31.473Z',
+      finished_at: '2025-10-28T15:20:36.087Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: [Object],
+      hooks: [],
+      product_map: [Object]
+    },
+    logs: []
+  }
+] to 56469:0
+2025-10-28T15:20:37.366Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2025-10-28T15:20:43.025Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2025-10-28T15:20:44.016Z CLI info [testhub:module]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  stopBuild: 0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn request={"finished_at":"2025-10-28T15:20:43.024Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2025-10-28T15:20:44.018Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2025-10-28T15:20:44.020Z CLI info [TEST REPORTING AND ANALYTICS:module]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Visit https://automation.browserstack.com/builds/0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn to view build report, insights, and many more debugging information all at one place!
+2025-10-28T15:20:47.869Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2025-10-28T15:22:04.449Z CLI info  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2025-10-28T15:22:07.340Z CLI info [main]  [manishasardar_HBC0EW]  [0vapmolbjj8yowdrxluhwjghe8opele4oh77njvn]  [2f43fd64-e222-4455-8835-18a5ffdfd0b0]  Received graceful signal termination, performing cleanup
